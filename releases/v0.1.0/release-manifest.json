@@ -1,0 +1,20 @@
+{
+  "archive": {
+    "filename": "acp-runner-self-serve-evaluation-v0.1.0-374ede49801a32ffb50cfa48f431585e1963ec5307771fe22b0502eeb5bde8be.zip",
+    "sha256": "374ede49801a32ffb50cfa48f431585e1963ec5307771fe22b0502eeb5bde8be",
+    "size_bytes": 264199
+  },
+  "archive_asset_url": "https://github.com/Viaprime/acp-runner-evaluation-releases/releases/download/v0.1.0/acp-runner-self-serve-evaluation-v0.1.0-374ede49801a32ffb50cfa48f431585e1963ec5307771fe22b0502eeb5bde8be.zip",
+  "checksum_asset_url": "https://github.com/Viaprime/acp-runner-evaluation-releases/releases/download/v0.1.0/SHA256SUMS",
+  "distribution_boundary": "PUBLIC_VALIDATION_RELEASE_ONLY_NOT_INDEPENDENT_USAGE_OR_COMMERCIAL_EVIDENCE",
+  "hosted_service": false,
+  "license_boundary": "EMBEDDED_LICENSE_NOTICE_IS_AUTHORITATIVE_NO_ADDITIONAL_RIGHTS_GRANTED",
+  "network_required_after_acquisition": false,
+  "production_authorized": false,
+  "release_page_url": "https://github.com/Viaprime/acp-runner-evaluation-releases/releases/tag/v0.1.0",
+  "release_tag": "v0.1.0",
+  "release_title": "ACP Runner Self-Serve Evaluation v0.1.0 — Validation Release",
+  "release_type": "PUBLIC_VALIDATION_RELEASE",
+  "release_version": "v0.1.0",
+  "source_release_id": "acp-runner-self-serve-evaluation-v0.1"
+}
